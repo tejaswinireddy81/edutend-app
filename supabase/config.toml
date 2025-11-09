@@ -1,0 +1,4 @@
+project_id = "jeblhvoirwmfxldrthth"
+
+[functions.verify-attendance]
+verify_jwt = true
